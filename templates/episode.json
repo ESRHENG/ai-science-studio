@@ -1,0 +1,279 @@
+{
+  "title": "车轮在往前转，录像里怎么倒着走？",
+  "topic": "视频中的时间混叠",
+  "challenge": "只凭回放猜车轮的方向",
+  "hooks": [
+    "屏幕里的轮子倒着走。结尾用橙色标记认出同一根辐条。"
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "离散取样时，重复图案可能看似倒转。",
+      "source": "UC Davis · ECS17 · The wagon-wheel effect",
+      "url": "https://www.cs.ucdavis.edu/~koehl/Teaching/ECS17/Chapters/Chapter1/wagon.html",
+      "note": "仅解释录制和回放中的采样现象。没有把连续光照下的视觉现象归结为同一机制。",
+      "checked": true
+    },
+    {
+      "id": "F2",
+      "claim": "若十二根辐条均匀分布，每帧正转 27°，无标记图案也可解释为每帧倒转 3°。",
+      "source": "本集几何推演，取样原理参考 MIT Computational Photography §12.1.2",
+      "url": "https://people.csail.mit.edu/fredo/comp-photo-book/12-video-01-motion-blur-and-temporal-sampling.html",
+      "note": "示意参数由编剧设定。360° ÷ 12 = 30°，27° − 30° = −3°。忽略运动模糊，曝光足够短。",
+      "checked": true
+    }
+  ],
+  "segments": [
+    {
+      "title": "客户要退货",
+      "seconds": 12,
+      "exit": "手机平放，轮轴居中",
+      "shots": [
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [
+            "hero"
+          ],
+          "desc": "从手机回放猛拉到阿禾的脸，工作台上的轮子仍在转",
+          "sfx": "轴承轻响，手机震动",
+          "lines": [
+            {
+              "who": "hero",
+              "text": "完了，客户说我装反了。"
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [
+            "guide"
+          ],
+          "desc": "咔哒侧身躲开滚来的螺帽，镜头朝向屏幕",
+          "sfx": "金属轻碰",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "他看的是车，还是视频？"
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [
+            "hero"
+          ],
+          "desc": "阿禾把手机贴到轮架旁，保持同一观察方向",
+          "sfx": "轮轴沙沙声",
+          "lines": [
+            {
+              "who": "hero",
+              "text": "现场往前，录像倒着走！"
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "俯拍手机平放，屏幕里的轮轴填满画面，准备用逐帧图替换屏幕",
+          "sfx": "轻点两下",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "把录像一帧帧拆开。",
+              "vo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "认错了哪根辐条",
+      "seconds": 18,
+      "entry": "手机平放，轮轴居中",
+      "exit": "画面定格在轮圈右侧",
+      "continuity": [
+        "后期用同一张十二辐条矢量轮图生成相邻帧，固定机位。不要让生成模型代算角度。"
+      ],
+      "shots": [
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "由手机切入轮图，正面垂直俯拍，固定圆心",
+          "sfx": "快门声",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "假设轮上有十二根辐条。",
+              "vo": true,
+              "claim": true,
+              "facts": [
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "一束暖光扫过两根相邻辐条间的扇形",
+          "sfx": "清脆短响",
+          "card": "360° ÷ 12 = 30°",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "每两根相隔三十度。",
+              "vo": true,
+              "claim": true,
+              "facts": [
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "透明的上一帧叠在下方，演示轮子顺时针旋转",
+          "sfx": "齿轮一响",
+          "card": "顺时针 27°",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "拍下一帧时，它正转了二十七度。",
+              "vo": true,
+              "claim": true,
+              "facts": [
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "推向原先十二点方向附近，上一根辐条停在左侧",
+          "sfx": "快门轻响",
+          "link": "沿轮缘推近，圆心不平移",
+          "lines": [
+            {
+              "who": "hero",
+              "text": "等等，旁边那根补过来了！",
+              "vo": true
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "叠加两条短刻线，只保留相邻位置的微小夹角",
+          "sfx": "轻微回拨声",
+          "card": "27° − 30° = −3°",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "看着就像倒退了三度。",
+              "vo": true,
+              "claim": true,
+              "facts": [
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "轮圈右侧定格，反光里出现一抹橙色",
+          "sfx": "胶带被撕下",
+          "lines": [
+            {
+              "who": "hero",
+              "text": "那我给它做个记号。",
+              "vo": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "让一根辐条有名字",
+      "seconds": 15,
+      "entry": "画面定格在轮圈右侧",
+      "shots": [
+        {
+          "dur": 3,
+          "place": "修车铺",
+          "cast": [
+            "hero"
+          ],
+          "desc": "轮子完全停稳。阿禾在一根辐条上贴橙色胶带，移开手",
+          "sfx": "胶带轻压"
+        },
+        {
+          "dur": 4,
+          "place": "修车铺",
+          "cast": [],
+          "desc": "同一机位重新播放模拟帧，后期叠加橙色标记逐帧顺时针移动",
+          "sfx": "两次快门声",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "盯着橙色这根，它往哪儿走？",
+              "vo": true,
+              "claim": true,
+              "facts": [
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 4,
+          "place": "修车铺",
+          "cast": [
+            "hero",
+            "guide"
+          ],
+          "desc": "阿禾举起手机，咔哒的镜头朝她转，保留左侧轮架",
+          "sfx": "轻笑",
+          "lines": [
+            {
+              "who": "hero",
+              "text": "往前。刚才我把隔壁那根认成它了！",
+              "claim": true,
+              "facts": [
+                "F1",
+                "F2"
+              ]
+            }
+          ]
+        },
+        {
+          "dur": 4,
+          "place": "修车铺",
+          "cast": [
+            "guide"
+          ],
+          "desc": "咔哒把一只小风扇推到镜头前，光圈收紧，切黑",
+          "sfx": "风扇起转声",
+          "lines": [
+            {
+              "who": "guide",
+              "text": "那你再看看，风扇怎么停了？"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

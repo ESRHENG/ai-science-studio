@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>AI Science Studio · 试映</title>
+<style>
+*{box-sizing:border-box}body{background:#111618;color:#f4efdf;font:16px/1.55 system-ui,sans-serif;
+margin:auto;max-width:1060px;padding:3vw 5vw}header,footer,.controls,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{font:600 12px monospace;letter-spacing:1px;color:#aab4b4}b,#tag{color:#ffbd78}
+header{border-bottom:1px solid #344044;padding:16px 0}h1{font-size:clamp(22px,3vw,36px)}
+main{padding:clamp(18px,4vw,42px);background:#1d272b;border-radius:18px;min-height:290px}
+#tag,time{font:600 15px monospace}#shot{font-size:clamp(19px,2.5vw,28px);margin:24px 0}
+#line{font-size:clamp(17px,2vw,22px);white-space:pre-line;color:#ffce93}#info{color:#acbfc1;font-size:14px}
+button{background:#2b383c;color:#fff;border:1px solid #415256;border-radius:9px;cursor:pointer;padding:10px 16px}
+button:focus-visible{outline:2px solid #fff}button:hover{background:#46605e}
+#play,#rail .on{background:#ffbe75;color:#161b1f}#rail{display:flex;gap:4px;margin-top:24px;overflow:auto}
+#rail button{flex-shrink:0;flex-basis:0;min-width:30px;padding:8px 0;font:13px monospace}
+#rail button:nth-child(even){border-color:#6a8186}input{width:100%;accent-color:#ffbe75;margin:16px 0}
+.controls{justify-content:flex-start;flex-wrap:wrap}.controls time{margin-left:auto}footer{margin:30px 0}
+details{margin-top:18px;color:#ffce93}pre{white-space:pre-wrap}summary{cursor:pointer}
+@media(max-width:510px){.controls{gap:5px}button{padding:9px}time,.controls time{font-size:13px}main{min-height:300px}}
+</style>
+<header><b>AI SCIENCE STUDIO</b><span id="format"></span></header>
+<h1 id="title"></h1>
+<main><div class="bar"><span id="tag"></span><time id="span"></time></div>
+<p id="shot"></p><p id="line"></p><div id="info"></div></main>
+<div id="rail" aria-label="选择分镜"></div>
+<input type="range" id="pos" min="0" value="0" step="0.01" aria-label="时间轴">
+<div class="controls"><button id="prev">上镜</button><button id="play">播放</button><button id="next">下镜</button><time id="tc"></time></div>
+<details id="warn"><summary>待修改</summary><pre id="issues"></pre></details>
+<footer><span>文字试映 · 无声</span><span>Keane / @esrhengwu</span></footer>
+<script>
+const data={"title": "车轮在往前转，录像里怎么倒着走？", "frames": [{"seg": 1, "n": 1, "sec": 3, "place": "修车铺", "cast": "阿禾", "desc": "从手机回放猛拉到阿禾的脸，工作台上的轮子仍在转", "lines": ["阿禾　完了，客户说我装反了。"], "sfx": "轴承轻响，手机震动", "card": "", "sources": ""}, {"seg": 1, "n": 2, "sec": 3, "place": "修车铺", "cast": "咔哒", "desc": "咔哒侧身躲开滚来的螺帽，镜头朝向屏幕", "lines": ["咔哒　他看的是车，还是视频？"], "sfx": "金属轻碰", "card": "", "sources": ""}, {"seg": 1, "n": 3, "sec": 3, "place": "修车铺", "cast": "阿禾", "desc": "阿禾把手机贴到轮架旁，保持同一观察方向", "lines": ["阿禾　现场往前，录像倒着走！"], "sfx": "轮轴沙沙声", "card": "", "sources": ""}, {"seg": 1, "n": 4, "sec": 3, "place": "修车铺", "cast": "", "desc": "俯拍手机平放，屏幕里的轮轴填满画面，准备用逐帧图替换屏幕", "lines": ["咔哒 · 画外　把录像一帧帧拆开。"], "sfx": "轻点两下", "card": "", "sources": ""}, {"seg": 2, "n": 1, "sec": 3, "place": "修车铺", "cast": "", "desc": "由手机切入轮图，正面垂直俯拍，固定圆心", "lines": ["咔哒 · 画外　假设轮上有十二根辐条。"], "sfx": "快门声", "card": "", "sources": "F2"}, {"seg": 2, "n": 2, "sec": 3, "place": "修车铺", "cast": "", "desc": "一束暖光扫过两根相邻辐条间的扇形", "lines": ["咔哒 · 画外　每两根相隔三十度。"], "sfx": "清脆短响", "card": "360° ÷ 12 = 30°", "sources": "F2"}, {"seg": 2, "n": 3, "sec": 3, "place": "修车铺", "cast": "", "desc": "透明的上一帧叠在下方，演示轮子顺时针旋转", "lines": ["咔哒 · 画外　拍下一帧时，它正转了二十七度。"], "sfx": "齿轮一响", "card": "顺时针 27°", "sources": "F2"}, {"seg": 2, "n": 4, "sec": 3, "place": "修车铺", "cast": "", "desc": "推向原先十二点方向附近，上一根辐条停在左侧", "lines": ["阿禾 · 画外　等等，旁边那根补过来了！"], "sfx": "快门轻响", "card": "", "sources": ""}, {"seg": 2, "n": 5, "sec": 3, "place": "修车铺", "cast": "", "desc": "叠加两条短刻线，只保留相邻位置的微小夹角", "lines": ["咔哒 · 画外　看着就像倒退了三度。"], "sfx": "轻微回拨声", "card": "27° − 30° = −3°", "sources": "F2"}, {"seg": 2, "n": 6, "sec": 3, "place": "修车铺", "cast": "", "desc": "轮圈右侧定格，反光里出现一抹橙色", "lines": ["阿禾 · 画外　那我给它做个记号。"], "sfx": "胶带被撕下", "card": "", "sources": ""}, {"seg": 3, "n": 1, "sec": 3, "place": "修车铺", "cast": "阿禾", "desc": "轮子完全停稳。阿禾在一根辐条上贴橙色胶带，移开手", "lines": [], "sfx": "胶带轻压", "card": "", "sources": ""}, {"seg": 3, "n": 2, "sec": 4, "place": "修车铺", "cast": "", "desc": "同一机位重新播放模拟帧，后期叠加橙色标记逐帧顺时针移动", "lines": ["咔哒 · 画外　盯着橙色这根，它往哪儿走？"], "sfx": "两次快门声", "card": "", "sources": "F2"}, {"seg": 3, "n": 3, "sec": 4, "place": "修车铺", "cast": "阿禾、咔哒", "desc": "阿禾举起手机，咔哒的镜头朝她转，保留左侧轮架", "lines": ["阿禾　往前。刚才我把隔壁那根认成它了！"], "sfx": "轻笑", "card": "", "sources": "F1 F2"}, {"seg": 3, "n": 4, "sec": 4, "place": "修车铺", "cast": "咔哒", "desc": "咔哒把一只小风扇推到镜头前，光圈收紧，切黑", "lines": ["咔哒　那你再看看，风扇怎么停了？"], "sfx": "风扇起转声", "card": "", "sources": ""}], "warnings": [], "ratio": "9:16"}, el=id=>document.getElementById(id), set=(id,t)=>el(id).textContent=t;
+const frames=data.frames, slider=el('pos'), rail=el('rail');
+let total=0,index=-1,playing=false,base=0,request;
+set('title',data.title);set('format',data.ratio+' / '+frames.length+' 镜');
+el('warn').hidden=!data.warnings.length;set('issues',data.warnings.join('\n'));
+frames.forEach((f,i)=>{
+ f.start=total;total=Math.round((total+Number(f.sec))*1000)/1000;
+ const b=document.createElement('button');b.style.flexGrow=f.sec;b.textContent=i+1;
+ b.title=f.place+' · '+f.sec+'s';b.onclick=()=>seek(f.start);rail.append(b);
+});
+slider.max=total;
+const fmt=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');
+function draw(t){
+ slider.value=t;set('tc',fmt(t)+' / '+fmt(total));
+ let j=0;while(j+1<frames.length&&frames[j+1].start<=t)j++;
+ if(j===index)return;index=j;
+ const f=frames[j];set('tag','第 '+f.seg+' 段  /  镜 '+f.n);set('span',f.sec+'s');
+ set('shot',f.desc);set('line',f.lines.join('\n')||'（无对白）');
+ set('info',[f.place,f.cast||'空镜',f.sfx&&'音效 '+f.sfx,f.card&&'字卡 '+f.card,f.sources&&'依据 '+f.sources].filter(Boolean).join('  ·  '));
+ [...rail.children].forEach((b,i)=>b.classList.toggle('on',j===i));
+ const b=rail.children[j];rail.scrollLeft=b.offsetLeft-rail.offsetLeft-rail.clientWidth/2;
+}
+function pause(){playing=false;cancelAnimationFrame(request);set('play','播放')}
+function seek(t){pause();draw(t)}
+function tick(){const t=Math.min(total,(performance.now()-base)/1000);draw(t);
+ if(t>=total)pause();else request=requestAnimationFrame(tick)}
+el('play').onclick=()=>{if(playing)return pause();playing=true;set('play','暂停');
+ base=performance.now()-(+slider.value>=total?0:+slider.value)*1000;tick()};
+slider.oninput=()=>seek(+slider.value);
+el('prev').onclick=()=>seek(frames[Math.max(index-1,0)].start);
+el('next').onclick=()=>seek(frames[Math.min(index+1,frames.length-1)].start);
+draw(0);
+</script></html>

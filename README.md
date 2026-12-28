@@ -12,7 +12,7 @@
 
 [观看 90 秒演示](https://github.com/user-attachments/assets/53b091e5-3357-48dc-af7c-321efecba660)　·　[本仓库视频](assets/demo.mp4)　·　[查看原图](assets/ep01-frames.jpg)
 
-剧照与视频来自硅基废话（[@DDJCXX](https://x.com/DDJCXX)）的 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403/assets)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 原样收录。
+剧照与视频来自 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403/assets)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 原样收录。
 
 ## 本版原创示例 · 车轮为什么会倒转？
 
@@ -90,6 +90,6 @@ python scripts/compile.py replace my-show/ep01/clips/第2段.mp4 6 12 补拍.mp4
 
 ## 来源与许可
 
-本版由 Keane（[@esrhengwu](https://x.com/esrhengwu)）改编和维护。上游为硅基废话（[@DDJCXX](https://x.com/DDJCXX)）的 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403)。保留其版权及许可声明。重新编写制作流程、样例和操作指南，扩展提示词与媒体工具，新增时间线、文字试映和自动测试。原版剧照与演示视频收录于 [assets](assets/)。
+本版由 Keane（[@esrhengwu](https://x.com/esrhengwu)）改编和维护。本项目基于 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403) 开发，新增时间线、文字试映和自动测试。原作者署名及版权声明见 [LICENSE](LICENSE)。
 
 脚本和测试按 MIT 发布。文档、模板和范例按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 署名、非商业使用。详见 [LICENSE](LICENSE)。

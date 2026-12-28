@@ -54,4 +54,4 @@ python scripts/make_prompts.py MY_SHOW ep01 all --strict
 - 有用户视频后，用 `python scripts/review_clip.py MY_SHOW ep01` 抽帧。逐段看角色、手、道具、光向、数字、运动方向和连续性。切点只是估算。检查实际音轨和字幕起止，听不到音频就明确说明。拍摄前的 SRT 根据句长估时，不能当作实录校时。
 - 按数字顺序拼接。命令见 [制作流程](README.md)。只用已获授权的素材和配乐。交付实际生成的文件和需要人工复核的短清单，避免把文字试映说成成片。完成后记录本集选题、比喻、证据和下期悬念。
 
-依据 [硅基废话的 AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series) 改编，保留 [原许可](LICENSE)。
+依据 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series) 改编，详见 [署名与许可](LICENSE)。

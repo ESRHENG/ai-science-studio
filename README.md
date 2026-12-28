@@ -1,12 +1,20 @@
 # AI 科普短剧工作室 · AI Science Studio
 
-**优化版作者　Keane · [@esrhengwu](https://x.com/esrhengwu)**
+**本版新增功能与《车轮》示例原创作者　Keane · [@esrhengwu](https://x.com/esrhengwu)**
 
 给一个问题，得到一集能试读、能分镜、能交给剪辑师的科普短剧。支持即梦、可灵等工具的提示词编排。拍摄与视频生成由你选择的工具完成。
 
 [直接读 Skill](SKILL.md)　·　[看完整剧本](examples/wheel/ep01/剧本.md)　·　[复制分镜和视频提示词](examples/wheel/ep01/提示词.md)　·　[查看剪辑表](examples/wheel/ep01/剪辑表.csv)
 
-## 先看一集
+## 原版短剧预览
+
+[![《睡觉真的比健身重要一万倍？》八格剧照，点击观看演示](assets/ep01-frames.jpg)](assets/demo.mp4)
+
+[观看 90 秒演示](https://github.com/user-attachments/assets/53b091e5-3357-48dc-af7c-321efecba660)　·　[本仓库视频](assets/demo.mp4)　·　[查看原图](assets/ep01-frames.jpg)
+
+剧照与视频来自硅基废话（[@DDJCXX](https://x.com/DDJCXX)）的 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403/assets)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 原样收录。
+
+## 本版原创示例 · 车轮为什么会倒转？
 
 > 阿禾皱着眉说「完了，客户说我装反了。」  
 > 咔哒问「他看的是车，还是视频？」  
@@ -82,6 +90,6 @@ python scripts/compile.py replace my-show/ep01/clips/第2段.mp4 6 12 补拍.mp4
 
 ## 来源与许可
 
-本版由 Keane（[@esrhengwu](https://x.com/esrhengwu)）改编和维护。上游为硅基废话（[@DDJCXX](https://x.com/DDJCXX)）的 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403)。保留其版权及许可声明。重新编写制作流程、样例和操作指南，扩展提示词与媒体工具，新增时间线、文字试映和自动测试。未打包原版视频及图片。
+本版由 Keane（[@esrhengwu](https://x.com/esrhengwu)）改编和维护。上游为硅基废话（[@DDJCXX](https://x.com/DDJCXX)）的 [AI Science Series](https://github.com/10291124jcjc-dotcom/ai-science-series/tree/519724cb10632e24e1e5e36a57f47c8ac7f3f403)。保留其版权及许可声明。重新编写制作流程、样例和操作指南，扩展提示词与媒体工具，新增时间线、文字试映和自动测试。原版剧照与演示视频收录于 [assets](assets/)。
 
 脚本和测试按 MIT 发布。文档、模板和范例按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 署名、非商业使用。详见 [LICENSE](LICENSE)。

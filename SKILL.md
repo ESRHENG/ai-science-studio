@@ -5,7 +5,7 @@ description: 将科学、生活、健康或科技选题做成可拍的中文科�
 
 # AI 科普短剧工作室 · AI Science Studio
 
-优化版作者 Keane · [@esrhengwu](https://x.com/esrhengwu)
+本版新增功能与《车轮》示例原创作者 Keane · [@esrhengwu](https://x.com/esrhengwu)
 
 ## 接到选题
 
